@@ -5,6 +5,7 @@ This is my personal terminal setup, powered by:
 - [Oh My Zsh](https://ohmyz.sh/)
 - [Powerlevel10k](https://github.com/romkatv/powerlevel10k)
 - [iTerm2](https://iterm2.com/)
+- [Fastfetch](https://github.com/fastfetch-cli/fastfetch)
 
 All config files are organized and backed up here for portability and ease of use across machines.
 
@@ -14,7 +15,7 @@ All config files are organized and backed up here for portability and ease of us
 
 ## ✨ Theme Screenshot
 
-<img width="938" height="360" alt="Screenshot 2025-09-08 at 2 22 17 AM" src="https://github.com/user-attachments/assets/a1928f18-9762-4305-bb24-24d0efbb1fe9" />
+<img width="845" height="545" alt="Screenshot 2025-09-10 at 11 05 41 AM" src="https://github.com/user-attachments/assets/2a013742-550a-4138-91e6-440e35f3c875" />
 
 ---
 
@@ -22,13 +23,17 @@ All config files are organized and backed up here for portability and ease of us
 
 ```text
 terminal-configs/
-├── .zshrc               # Zsh shell config
-├── .p10k.zsh            # Powerlevel10k prompt config
-├── iterm2-profile/      # iTerm2 profile or color scheme
+├── .zshrc                # Zsh shell config
+├── .p10k.zsh             # Powerlevel10k prompt config
+├── fastfetch/            # Fastfetch system info configs
+│   └── config.jsonc
+├── iterm2-profile/       # iTerm2 profile(s) or color schemes
 │   └── sky-blue.json
-├── oh-my-zsh-custom/    # Custom oh-my-zsh plugins & themes
+├── oh-my-zsh-custom/     # Custom oh-my-zsh plugins & themes
 │   ├── plugins/
 │   └── themes/
+├── README.md             # Documentation for your setup
+└── .gitignore            # Git ignore rules
 ```
 
 ---
@@ -41,7 +46,7 @@ terminal-configs/
 
 ### 2. Symlink the Config Files
 
-<pre>ln -sf $(pwd)/.zshrc ~/.zshrc <br>ln -sf $(pwd)/.p10k.zsh ~/.p10k.zsh</pre>
+<pre>ln -sf $(pwd)/.zshrc ~/.zshrc <br>ln -sf $(pwd)/.p10k.zsh ~/.p10k.zsh <br>ln -sf $(pwd)/fastfetch ~/.config/fastfetch</pre>
 
 > *Replace $(pwd) with the full path if you're not already inside the folder.*
 
